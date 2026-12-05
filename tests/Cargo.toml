@@ -18,8 +18,8 @@ wiktionary-en-lua = { path = "../crates/wiktionary-en-lua" }
 wiktionary-en-db = { path = "../crates/wiktionary-en-db" }
 wiktionary-en-download = { path = "../crates/wiktionary-en-download" }
 serde_json = { workspace = true }
-rstest = "0.26.1"
-lazy_static = "1.5.0"
+rstest = "0.29.1"
+lazy_static = "1.5.1"
 tokio = { workspace = true }
 rustainers = "0.15.1"
 [[test]]

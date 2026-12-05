@@ -10,7 +10,7 @@ pub const COUCH_DB_PORT: u16 = 5984;
 pub type CouchDBContainer = Container<GenericImage>;
 
 pub async fn start_couchdb() -> Result<CouchDBContainer> {
-    let name = ImageName::new_with_tag("docker.io/couchdb", "3.5.2");
+    let name = ImageName::new_with_tag("docker.io/couchdb", "3.5.3");
     let mut image = GenericImage::new(name);
     image.add_env_var("COUCHDB_PASSWORD", env!("COUCH_DB_PASSWORD"));
     image.add_env_var("COUCHDB_USER", env!("COUCH_DB_USER"));

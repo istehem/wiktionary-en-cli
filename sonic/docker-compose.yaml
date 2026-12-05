@@ -5,7 +5,7 @@ services:
     ports:
       - 1491:1491
     environment:
-      SONIC_CHANNEL__AUTH_PASSWORD: ${SONIC_PASSWORD}
+      SONIC_CHANNEL__AUTH_PASSWORD: ${SONIC_PASSWORD?}
     volumes:
       - ./config.cfg:/etc/sonic.cfg
       - ./store/:/var/lib/sonic/store/

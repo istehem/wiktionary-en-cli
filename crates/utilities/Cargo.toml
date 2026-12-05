@@ -11,4 +11,4 @@ serde = { workspace = true }
 serde_json = { workspace = true }
 anyhow = { workspace = true }
 colored = { workspace = true }
-minus = { version = "5.7.2", features = ["static_output", "search"] }
+minus = { version = "5.8.0", features = ["static_output", "search"] }

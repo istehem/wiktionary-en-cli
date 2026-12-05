@@ -10,7 +10,7 @@ utilities = { path = "../utilities" }
 anyhow = { workspace = true }
 serde = { workspace = true }
 colored = { workspace = true }
-indoc = "2.0.7"
+indoc = "2.0.8"
 textwrap = { workspace = true } 
 mlua = { workspace = true }
 couch_rs = { workspace = true }

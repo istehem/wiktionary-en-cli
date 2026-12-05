@@ -9,7 +9,7 @@ edition = "2021"
 utilities = { path = "../utilities" }
 wiktionary-en-entities = { version = "0.1.0", path = "../wiktionary-en-entities" }
 sonic-channel = { version = "1.1.0", features = ["ingest", "search"] }
-base64 = "0.22.1"
+base64 = "0.23.1"
 anyhow = {workspace = true} 
 edit-distance = { workspace = true }
 streaming-iterator = { version = "0.1.9" }
