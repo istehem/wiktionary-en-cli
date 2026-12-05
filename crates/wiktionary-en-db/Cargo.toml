@@ -10,6 +10,6 @@ utilities = { path = "../utilities" }
 wiktionary-en-entities = { path = "../wiktionary-en-entities" }
 anyhow = {workspace = true}
 mlua = { workspace = true }
-couch_rs = "0.13.1"
+couch_rs = { workspace = true }
 tokio = { workspace = true }
 serde_json = { workspace = true }

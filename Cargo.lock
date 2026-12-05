@@ -2811,6 +2811,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "wiktionary-en"
+version = "0.1.0"
+
+[[package]]
 name = "wiktionary-en-cli"
 version = "0.1.0"
 dependencies = [
