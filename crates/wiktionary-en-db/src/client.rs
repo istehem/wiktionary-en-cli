@@ -327,9 +327,9 @@ impl DbClient {
             .query_raw(ANALYTICS_DESIGN_DOC_NAME, WORD_COUNT_VIEW_NAME, None)
             .await;
         match result {
-            Ok(result) => return Ok(word_count_view_as_u64(result)),
+            Ok(result) => Ok(word_count_view_as_u64(result)),
             Err(err) => match err.status() {
-                Some(StatusCode::NOT_FOUND) => return Ok(0),
+                Some(StatusCode::NOT_FOUND) => Ok(0),
                 _ => bail!(err)
             }
         }
