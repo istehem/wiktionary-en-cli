@@ -325,8 +325,14 @@ impl DbClient {
         let result = self
             .database
             .query_raw(ANALYTICS_DESIGN_DOC_NAME, WORD_COUNT_VIEW_NAME, None)
-            .await?;
-        Ok(word_count_view_as_u64(result))
+            .await;
+        match result {
+            Ok(result) => return Ok(word_count_view_as_u64(result)),
+            Err(err) => match err.status() {
+                Some(StatusCode::NOT_FOUND) => return Ok(0),
+                _ => bail!(err)
+            }
+        }
     }
 
     pub async fn insert_wiktionary_file(
